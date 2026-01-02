@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- Python 3.13+ + Standard library only (dataclasses, datetime, typing) (001-phase1-todo-console)
+- In-memory dictionary mapping task IDs to Task objects (001-phase1-todo-console)
+
+## Recent Changes
+- 001-phase1-todo-console: Added Python 3.13+ + Standard library only (dataclasses, datetime, typing)
